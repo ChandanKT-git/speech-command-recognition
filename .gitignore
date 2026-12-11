@@ -1,0 +1,15 @@
+# Datasets & processed tensors
+data/
+processed_data/
+
+# Submission archives
+*.zip
+
+# Python caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Keep only the best model checkpoint and all evaluation logs
+models/*.pt
+!models/E_Best_Combined_best.pt
